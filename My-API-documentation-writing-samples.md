@@ -31,6 +31,6 @@ You can use the balance request to find out what the amount available in credit 
 
 GET operation is only possible for this request
 End-point for this operation :
-{{baseUrl}}/v1/balance
+`{{baseUrl}}/v1/balance`
 
  
