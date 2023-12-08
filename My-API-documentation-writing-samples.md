@@ -18,6 +18,8 @@ Authorization: bearer sk_test_iuhfiuehfjewhfjhefhjehf743r8yh3ygfu43h87tyt9u84yg9
 ## Request & Responses of stripe API
 what is the request you can use ...
 what can you expect as a response ...
+200 ok ...
+400 bad request
 
 ## functionality 
 what can you do using the stripe API
@@ -34,6 +36,7 @@ End-point for this operation :
  
  `{{baseUrl}}/v1/balance`
 
+#### Responses
 Response will return standard codes:
 
 response code `200: OK`
@@ -61,5 +64,8 @@ response code `200: OK`
     ]
 }
 
+
+#### Parameters 
+`pramater1` : this is when you should use it; type; optional/mandatory; do we have prefixed values; enter an example...
 
  
