@@ -25,3 +25,12 @@ what can you do using the stripe API
 As a developer using the stripe API you can:
 - check balance on credit card
 - ... 
+
+### Balance
+You can use the balance request to find out what the amount available in credit card ...
+
+GET operation is only possible for this request
+End-point for this operation :
+{{baseUrl}}/v1/balance
+
+ 
